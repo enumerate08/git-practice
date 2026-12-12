@@ -1,1 +1,1 @@
-function registration{let name = prompt()}
+function registration{ let name = prompt() }
